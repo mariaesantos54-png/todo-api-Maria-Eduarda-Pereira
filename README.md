@@ -14,10 +14,14 @@ API de gestão de tarefas feita com Node.js, Express e MySQL, no padrão MVC.
 
 ## Endpoints
 
-_(Sprint 2: uma linha para cada rota da API)_
+| Método | Rota | O que faz | Status de sucesso |
+| GET | /tarefas | Lista todas as tarefas (com filtro opcional por status ou prioridade) | 200 |
+| GET | /tarefas/:id | Busca uma tarefa específica pelo id | 200 |
+| POST | /tarefas | Cadastra uma nova tarefa | 201 |
+| PUT | /tarefas/:id | Atualiza todos os dados de uma tarefa | 200 |
+| PATCH | /tarefas/:id | Atualiza parcialmente uma tarefa | 200 |
+| DELETE | /tarefas/:id | Remove uma tarefa pelo id | 204 |
 
-| Método | Rota     | O que faz     | Status de sucesso |
-| GET    | /tarefas | _(preencher)_ |        200        |
 
 ## Diagrama de classes
 
@@ -27,7 +31,7 @@ _(Sprint 2: uma linha para cada rota da API)_
 
 # Acompanhamento do projeto
 
-**Quadro usado:** _(preencher: GitHub Projects ou Trello)_
+**Quadro usado:** GitHub Projects 
 
 ## Sprint 1 — Tarefas
 
@@ -51,7 +55,7 @@ _(Sprint 2: uma linha para cada rota da API)_
 
 ![Quadro no fim do Sprint 2](docs/sprint2-fim.png)
 
-**Placar do `npm run conferir`:** Sprint 1: _(preencher)_ de 14 · Sprint 2: de 8 · Bônus: 5 de 5
+**Placar do `npm run conferir`:** Sprint 1: _(preencher)_ de 14 · Sprint 2: _(preencher)_ de 8 · Bônus: _(preencher)_ de 5
 
 ## Reflexão final
 
