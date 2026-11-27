@@ -7,7 +7,7 @@ const PRIORIDADES = ["baixa", "media", "alta"];
 const STATUS = ["a_fazer", "fazendo", "feita"];
 
 async function listarTarefas(filtros) {
-  const [linhas] = await db.query("SELECT * FROM ________");
+  const [linhas] = await db.query("SELECT * FROM tarefas");
   let resultado = linhas;
   return resultado;
 }
