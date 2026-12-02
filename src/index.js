@@ -15,13 +15,13 @@ app.use(logger);
 app.use(routes);
 
 app.get("/", (req, res) => {
-  res.send("API de Tarefas no ar!");
+  res.send("A API de Tarefas no ar!");
 });
 
 app.use(rotaNaoEncontrada);
 app.use(tratarErros);
 
 app.listen(PORTA, () => {
-  console.log("Servidor rodando em http://localhost:" + PORTA);
+  console.log("O Servidor está rodando em http://localhost:" + PORTA);
   testarConexao();
 });

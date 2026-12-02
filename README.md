@@ -16,14 +16,16 @@ API de gestão de tarefas feita com Node.js, Express e MySQL, no padrão MVC.
 
 _(Sprint 2: uma linha para cada rota da API)_
 
-| Método | Rota | O que faz | Status de sucesso |
-| :--- | :--- | :--- | :---: |
-| GET | /tarefas | Lista todas as tarefas (com filtro opcional por status ou prioridade) | 200 |
-| GET | /tarefas/:id | Busca uma tarefa específica pelo id | 200 |
-| POST | /tarefas | Cadastra uma nova tarefa | 201 |
-| PUT | /tarefas/:id | Atualiza todos os dados de uma tarefa | 200 |
-| PATCH | /tarefas/:id | Atualiza parcialmente uma tarefa | 200 |
-| DELETE | /tarefas/:id | Remove uma tarefa pelo id | 204 |
+| Método | Rota | Descrição | Respostas |
+|:--|:--|:--|:--|
+| GET | `/categorias` | Lista categorias. | `200` |
+| GET | `/categorias/:id` | Busca uma categoria por ID. | `200`, `400`, `404` |
+| POST | `/categorias` | Cria uma categoria; requer o campo `nome`. | `201`, `400` |
+| PUT | `/categorias/:id` | Atualiza o nome da categoria. | `200`, `400`, `404` |
+| PATCH | `/categorias/:id` | Atualiza o nome da categoria. | `200`, `400`, `404` |
+| DELETE | `/categorias/:id` | Exclui uma categoria sem tarefas associadas. | `204`, `400`, `404`, `409` |
+
+Uma categoria ligada a uma tarefa não pode ser excluída ou seja a minha API responde a `409`.
 
 
 ## Diagrama de classes
@@ -46,22 +48,37 @@ _(Sprint 2: uma linha para cada rota da API)_
 
 ![Quadro no fim do Sprint 1](docs/sprint1-fim.png)
 
-**Placar do `npm run conferir`:** Sprint 1:  14 de 14 · Bônus: 2 de 5
+**Placar do `npm run conferir`:** 
+- Sprint 1:  14 de 14 
+- Bônus:  5 de 5 
 
 ## Sprint 2 — Categorias e relacionamento
 
 **Quadro no início:**
 
-![Quadro no início do Sprint 2](docs/sprint2-inicio.png)
+![Quadro no início do Sprint 2](docs/sprint2-inicio.pjng)
 
 **Quadro no fim:**
 
 ![Quadro no fim do Sprint 2](docs/sprint2-fim.png)
 
-**Placar do `npm run conferir`:** Sprint 1: _(preencher)_ de 14 · Sprint 2: _(preencher)_ de 8 · Bônus: _(preencher)_ de 5
+**Placar do `npm run conferir`:** 
+- Sprint 1:  14 de 14 
+- Sprint 2:  8 de 8  
+- Bônus:  5 de 5 
 
 ## Reflexão final
 
-- **O que aprendi:** _(preencher)_
-- **O que foi mais difícil:** _(preencher)_
-- **O que eu faria diferente:** _(preencher)_
+- **O que aprendi:** Eu aprendi a estruturar uma API REST com o Node.js e o Express
+  usando o padrão MVC, aprendi tambem a integrar a aplicação ao MySQL e colocar operações
+  CRUD, relacionar tabelas, validações e tratamento de erros HTTP.
+
+- **O que foi mais difícil:** Eu acho que a parte mais desafil foi ligar tarefas e
+  categorias corretamente, principalmente na hora de garantir que as consultas voltassem 
+  os dados relacionados e que as chaves estrangeiras fossem tratadas com as
+  respostas HTTP corretas.
+
+- **O que eu faria diferente:** Eu começaria definindo e testando os contratos
+  das rotas e do banco desde o começo, colocaria cada funcionalidade em
+  etapas menores e executaria uma conferência com frequência para analisar 
+  os problemas de integração bem mais cedo.
