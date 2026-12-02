@@ -56,7 +56,7 @@ Uma categoria ligada a uma tarefa não pode ser excluída ou seja a minha API re
 
 **Quadro no início:**
 
-![Quadro no início do Sprint 2](docs/sprint2-inicio.pjng)
+![Quadro no início do Sprint 2](docs/sprint2-inicio.png)
 
 **Quadro no fim:**
 
