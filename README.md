@@ -73,7 +73,7 @@ Uma categoria ligada a uma tarefa não pode ser excluída ou seja a minha API re
   usando o padrão MVC, aprendi tambem a integrar a aplicação ao MySQL e colocar operações
   CRUD, relacionar tabelas, validações e tratamento de erros HTTP.
 
-- **O que foi mais difícil:** Eu acho que a parte mais desafil foi ligar tarefas e
+- **O que foi mais difícil:** Eu acho que a parte mais dificil foi ligar tarefas e
   categorias corretamente, principalmente na hora de garantir que as consultas voltassem 
   os dados relacionados e que as chaves estrangeiras fossem tratadas com as
   respostas HTTP corretas.
