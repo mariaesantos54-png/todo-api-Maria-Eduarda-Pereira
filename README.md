@@ -48,7 +48,7 @@ Uma categoria ligada a uma tarefa não pode ser excluída ou seja a minha API re
 
 ![Quadro no fim do Sprint 1](docs/sprint1-fim.png)
 
-**Placar do `npm run conferir`:** 
+**Como ficou o placar do `npm run conferir`:** 
 - Sprint 1:  14 de 14 
 - Bônus:  5 de 5 
 
@@ -62,7 +62,7 @@ Uma categoria ligada a uma tarefa não pode ser excluída ou seja a minha API re
 
 ![Quadro no fim do Sprint 2](docs/sprint2-fim.png)
 
-**Placar do `npm run conferir`:** 
+**Como ficou o placar do `npm run conferir`:** 
 - Sprint 1:  14 de 14 
 - Sprint 2:  8 de 8  
 - Bônus:  5 de 5 
